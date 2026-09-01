@@ -1,3 +1,6 @@
+# superpowers 临时状态文件
+.superpowers/
+
 # Logs
 logs
 *.log
